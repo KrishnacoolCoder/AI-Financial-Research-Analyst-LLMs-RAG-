@@ -1,0 +1,189 @@
+[
+  {
+    "id": "msft_01",
+    "question": "What was Microsoft's total revenue in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      24,
+      25
+    ],
+    "keywords": [
+      "281,724",
+      "revenue"
+    ]
+  },
+  {
+    "id": "msft_02",
+    "question": "How much did Microsoft's revenue increase in fiscal year 2025 compared with fiscal year 2024?",
+    "company": "MSFT",
+    "gold_pages": [
+      24
+    ],
+    "keywords": [
+      "36.6 billion",
+      "15%"
+    ]
+  },
+  {
+    "id": "msft_03",
+    "question": "Which Microsoft segment had the fastest revenue growth in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      25
+    ],
+    "keywords": [
+      "intelligent cloud",
+      "21%"
+    ]
+  },
+  {
+    "id": "msft_04",
+    "question": "What drove Intelligent Cloud revenue growth in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      26
+    ],
+    "keywords": [
+      "Azure",
+      "34%",
+      "demand"
+    ]
+  },
+  {
+    "id": "msft_05",
+    "question": "What drove Productivity and Business Processes revenue growth?",
+    "company": "MSFT",
+    "gold_pages": [
+      25,
+      26
+    ],
+    "keywords": [
+      "Microsoft 365 Commercial",
+      "13%"
+    ]
+  },
+  {
+    "id": "msft_06",
+    "question": "What was Microsoft's operating income in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      24,
+      25
+    ],
+    "keywords": [
+      "128,528",
+      "operating income"
+    ]
+  },
+  {
+    "id": "msft_07",
+    "question": "What was Microsoft's research and development expense in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      27
+    ],
+    "keywords": [
+      "32,488",
+      "research and development"
+    ]
+  },
+  {
+    "id": "msft_08",
+    "question": "Why did Microsoft Cloud gross margin percentage decrease in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      25,
+      26
+    ],
+    "keywords": [
+      "scaling",
+      "AI infrastructure"
+    ]
+  },
+  {
+    "id": "msft_09",
+    "question": "How much cash from operations did Microsoft generate in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      30
+    ],
+    "keywords": [
+      "136.2 billion",
+      "cash from operations"
+    ]
+  },
+  {
+    "id": "msft_10",
+    "question": "What was Microsoft's cash, cash equivalents, and short-term investments balance at June 30, 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      29
+    ],
+    "keywords": [
+      "94.6 billion",
+      "short-term investments"
+    ]
+  },
+  {
+    "id": "msft_11",
+    "question": "What major tax dispute with the IRS did Microsoft disclose?",
+    "company": "MSFT",
+    "gold_pages": [
+      29
+    ],
+    "keywords": [
+      "28.9 billion",
+      "IRS",
+      "tax"
+    ]
+  },
+  {
+    "id": "msft_12",
+    "question": "What did Microsoft say about investments in cloud and AI infrastructure and their effect on operating margins?",
+    "company": "MSFT",
+    "gold_pages": [
+      22
+    ],
+    "keywords": [
+      "cloud and AI infrastructure",
+      "operating margins"
+    ]
+  },
+  {
+    "id": "msft_13",
+    "question": "What was Azure and other cloud services revenue growth in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      26
+    ],
+    "keywords": [
+      "34%",
+      "Azure and other cloud services"
+    ]
+  },
+  {
+    "id": "msft_14",
+    "question": "What was Microsoft's net income in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      24
+    ],
+    "keywords": [
+      "101,832",
+      "net income"
+    ]
+  },
+  {
+    "id": "msft_15",
+    "question": "What were Microsoft's three reportable business segments in fiscal year 2025?",
+    "company": "MSFT",
+    "gold_pages": [
+      25
+    ],
+    "keywords": [
+      "Productivity and Business Processes",
+      "Intelligent Cloud",
+      "More Personal Computing"
+    ]
+  }
+]
