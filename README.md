@@ -445,14 +445,6 @@ The UI also reports:
 
 An invalid source ID is treated as unverified rather than silently mapped to another source.
 
-## 21. Interview-ready engineering story
-
-A concise way to explain the system:
-
-> I built a local financial RAG system where annual-report pages are extracted with metadata, chunked, embedded with BGE, indexed in FAISS, retrieved with company filtering, optionally reranked with a cross-encoder, and passed to an OpenAI-compatible LLM. I added page-grounded citations and a retrieval benchmark using Recall@5, Recall@10 and MRR so the system can be evaluated instead of relying only on subjective demos.
-
-Key trade-offs:
-
 - **FAISS over a managed vector DB:** local, reproducible and sufficient for portfolio-scale data.
 - **Dense retrieval + optional reranking:** fast candidate generation followed by more precise scoring.
 - **Page-level metadata:** enables auditable financial answers.
